@@ -25,3 +25,6 @@ load -> validate -> normalise -> reconcile -> analyse -> calculate
 - "Revised" accounts win, then the latest filing date.
 - A value 10x away from both neighbours is suspect and excluded unless corrections are on.
 - The first and last years cannot be judged by that rule.
+
+## AI chats
+My full AI conversations are in the [ai-chats](ai-chats/) folder.
